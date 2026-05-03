@@ -1,0 +1,12 @@
+Repositorio:
+Es el lugar donde se guarda todo el proyecto: archivos,carpetas 
+y su historial de cambios. Funciona como una “carpeta inteligente”
+que permite organizar y controlar todo lo que pasa en el desarrollo.
+Commit:
+Es cuando guardas un cambio en el proyecto con un mensaje que
+explica qué hiciste. Es como tomar una “foto” del estado del proyecto
+en ese momento para poder consultarlo o volver atrás después.
+Push:
+Es el proceso de enviar los cambios guardados (commits) a un
+repositorio remoto. Esto permite que otras personas vean y trabajen
+con las últimas actualizaciones del proyecto.
